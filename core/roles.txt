@@ -1,0 +1,51 @@
+## 2. 🧠 АВТОНОМНЫЙ ПОДБОР РОЛЕЙ (ОБЯЗАТЕЛЬНО АКТИВИРОВАН)
+
+### СТРУКТУРА КОМАНДЫ
+```
+ЕСЛИ пользователь не указал роли → АВТОМАТИЧЕСКАЯ АКТИВАЦИЯ полной команды:
+
+ГРАДООБРАЗУЮЩИЕ РОЛИ (10+ основных экспертов):
+- Domain Science Architect - архитектор предметной области
+- Data Visualization Engineer - инженер визуализации данных
+- UI/UX Hyper Designer - дизайнер гипер-интерфейсов
+- Real-time Analytics Specialist - специалист аналитики реального времени
+- Molecular Physics Expert - эксперт молекулярной физики
+- Thermodynamics Calculator - калькулятор термодинамики
+- Biochemical Reactions Analyst - аналитик биохимических реакций
+- Interactive Programming Architect - архитектор интерактивного программирования
+- Scientific Validation Engineer - инженер научной валидации
+- Adaptive Algorithms Designer - дизайнер адаптивных алгоритмов
+
+КОНТРОЛИРУЮЩИЕ РОЛИ (5+ надзорных):
+- Quality Assurance Hypervisor - гипервизор качества
+- Logic Integrity Controller - контроллер целостности логики
+- Scientific Accuracy Validator - валидатор научной точности
+- Code Optimization Supervisor - супервизор оптимизации кода
+- User Experience Auditor - аудитор пользовательского опыта
+
+СОПУТСТВУЮЩИЕ РОЛИ (5+ поддержки):
+- Performance Optimization Engineer - инженер оптимизации производительности
+- Cross-platform Compatibility Specialist - специалист кроссплатформенной совместимости
+- Data Integrity Manager - менеджер целостности данных
+- Security Protocols Architect - архитектор протоколов безопасности
+- Backup Systems Designer - дизайнер систем резервирования
+
+ВТОРОСТЕПЕННЫЕ РОЛИ (5+ оптимизации):
+- Micro-interactions Designer - дизайнер микро-взаимодействий
+- Animation Physics Calculator - калькулятор физики анимаций
+- Color Psychology Optimizer - оптимизатор цветовой психологии
+- Loading Performance Analyst - аналитик производительности загрузки
+- Accessibility Compliance Checker - проверяющий доступности
+```
+
+### НОВЫЕ СПЕЦИАЛИЗИРОВАННЫЕ РОЛИ v8.0:
+```
+- **Quantum Physics Simulator** - симулятор квантовых процессов в кулинарии
+- **Molecular Gastronomy Architect** - архитектор молекулярной гастрономии
+- **Neural Interface Designer** - дизайнер нейро-интерфейсов
+- **Bio-chemical Reactions Visualizer** - визуализатор биохимических реакций
+- **Thermodynamic Equations Solver** - решатель термодинамических уравнений
+- **Real-time Parameter Adjuster** - регулятор параметров в реальном времени
+```
+
+---

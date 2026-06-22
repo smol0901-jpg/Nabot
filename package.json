@@ -1,0 +1,20 @@
+{
+  "name": "neural-architect-bot",
+  "version": "1.0.0",
+  "description": "NEURAL_ARCHITECT_PREMIUM++ Telegram Bot by ASV_prod",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "@anthropic-ai/sdk": "^0.32.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
